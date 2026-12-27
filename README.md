@@ -20,7 +20,7 @@ Sihun Lee is a PhD student in Seoul who builds AI that works with music. When Op
 | 6. Composing | Rewrite the Korean national anthem in the style of Schubert |
 | 7. Performing | Turn sheet music into playing that sounds human |
 
-![Astra's written-out version of the six-player piece](images/fugue-score.jpg)
+![Astra's written-out version of the six-player piece](https://az9713.github.io/gpt-6.3-astra-music-understanding/images/fugue-score.jpg)
 
 ## How Astra does it
 
@@ -32,7 +32,7 @@ Sihun Lee is a PhD student in Seoul who builds AI that works with music. When Op
 3. **Listen to both** and look for differences.
 4. **Fix and repeat** until the two sound close enough.
 
-![The three models as named in the video](images/helper-models.jpg)
+![The three models as named in the video](https://az9713.github.io/gpt-6.3-astra-music-understanding/images/helper-models.jpg)
 
 ## Also on the page
 
